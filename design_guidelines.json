@@ -1,0 +1,113 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy)",
+  "brand": {
+    "name": "MediVue",
+    "vibe": "Trustworthy, calm, highly legible, modern medical, soft utility",
+    "description": "A health/medication safety app designed to feel cohesive, visually clear, warm-but-clinical, abandoning the generic medical blue for a distinct earthy sage green and terracotta identity."
+  },
+  "colors": {
+    "primary": "#2B5341",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#E8EBE9",
+    "secondary_foreground": "#2B5341",
+    "accent": "#E07A5F",
+    "accent_foreground": "#FFFFFF",
+    "background": "#F7F7F5",
+    "surface": "#FFFFFF",
+    "muted": "#F0F0EE",
+    "muted_foreground": "#8C9691",
+    "border": "#E2E4E2",
+    "text_primary": "#1A1D1C",
+    "text_secondary": "#5B6360",
+    "success": "#4A7C59",
+    "warning": "#E9C46A",
+    "danger": "#D9534F",
+    "info": "#4A707A"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "h1": "text-4xl font-bold tracking-tight text-[#1A1D1C]",
+    "h2": "text-2xl font-bold tracking-tight text-[#1A1D1C]",
+    "h3": "text-xl font-semibold tracking-tight text-[#1A1D1C]",
+    "body": "text-base font-normal leading-relaxed text-[#5B6360]",
+    "small": "text-sm font-medium text-[#8C9691]",
+    "label": "text-xs font-bold uppercase tracking-widest text-[#8C9691]"
+  },
+  "layout": {
+    "grid": "8pt grid system. Standard Tailwind spacing (p-2, p-4, p-6). Mobile-first max-w-md mx-auto container for web to simulate mobile experience.",
+    "spacing": {
+      "xs": "0.25rem",
+      "sm": "0.5rem",
+      "md": "1rem",
+      "lg": "1.5rem",
+      "xl": "2rem",
+      "xxl": "3rem"
+    },
+    "border_radius": "rounded-2xl or rounded-3xl for cards/surfaces to convey softness.",
+    "shadows": "shadow-sm or ambient drop-shadow-[0_4px_24px_rgba(43,83,65,0.08)] for floating elements."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#2B5341] text-white rounded-full h-12 px-6 font-semibold flex items-center justify-center min-w-[44px]",
+      "secondary": "bg-[#E8EBE9] text-[#2B5341] rounded-full h-12 px-6 font-semibold flex items-center justify-center min-w-[44px]",
+      "accent": "bg-[#E07A5F] text-white rounded-full h-12 px-6 font-semibold flex items-center justify-center shadow-lg min-w-[44px]"
+    },
+    "cards": {
+      "default": "bg-[#FFFFFF] rounded-3xl p-6 border border-[#E2E4E2] shadow-sm",
+      "interactive": "bg-[#FFFFFF] rounded-3xl p-6 border border-[#E2E4E2] shadow-sm hover:border-[#2B5341] hover:shadow-md transition-all cursor-pointer"
+    },
+    "inputs": {
+      "default": "bg-[#F7F7F5] border border-[#E2E4E2] rounded-xl h-12 px-4 text-[#1A1D1C] focus:ring-2 focus:ring-[#2B5341] focus:border-transparent"
+    },
+    "bottom_nav": {
+      "container": "fixed bottom-0 w-full max-w-md bg-white/90 backdrop-blur-xl border-t border-[#E2E4E2] pb-safe pt-2 px-6 flex justify-between items-center z-50 rounded-t-3xl shadow-[0_-4px_24px_rgba(0,0,0,0.04)]",
+      "item": "flex flex-col items-center justify-center space-y-1 text-[#8C9691] hover:text-[#2B5341] transition-colors"
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Clean, thin lines. Standard size 24px."
+  },
+  "media": {
+    "hero_onboarding": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/12232dee-f585-4a49-a964-f533ecedf98d/images/8ade3723e0253065b728d6bf8e65f8c1e1e8f0a6aa12ef7ce71ad9a93b7c422f.png",
+      "description": "3D floating capsule pill above a glowing smartphone screen for the onboarding splash screen."
+    },
+    "scan_pill_feature": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/12232dee-f585-4a49-a964-f533ecedf98d/images/b6279afa0a7c0cc53914adbbc4ef814c78dc9064d366e34a2d90c679585badb7.png",
+      "description": "3D viewfinder UI framing a white pill, used in the 'Add Pill via AI Scan' feature."
+    },
+    "empty_state_done": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/12232dee-f585-4a49-a964-f533ecedf98d/images/e1aa9a3d359cf2b995070afe5f8b16e95d17ea087e89bf286ea6044be2deedea.png",
+      "description": "3D checkmark in a circular badge, used when all pills for the day are taken."
+    },
+    "avatars": [
+      {
+        "url": "https://images.unsplash.com/photo-1770393391946-7d9b658deec3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHw0fHxzbWlsaW5nJTIwZmFjZSUyMHBvcnRyYWl0JTIwY2xlYW4lMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3NjYxNTg3M3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Profile picture for family member 1 (e.g. Self)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758523672300-500f7148726c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwzfHxzbWlsaW5nJTIwZmFjZSUyMHBvcnRyYWl0JTIwY2xlYW4lMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3NjYxNTg3M3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Profile picture for family member 2 (e.g. Partner)"
+      },
+      {
+        "url": "https://images.pexels.com/photos/36813426/pexels-photo-36813426.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Profile picture for family member 3 (e.g. Father/Son)"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Simulate a mobile application in a web environment. Wrap the main view in a container like: max-w-md mx-auto min-h-screen bg-[#F7F7F5] relative overflow-x-hidden shadow-2xl",
+    "Adhere strictly to the color palette provided; do NOT fall back to standard Tailwind blue/gray. Use the defined Hex codes.",
+    "Use Outfit for headings and Manrope for body text (import via next/font or Google Fonts).",
+    "Ensure all buttons and touch targets are at least 44px (h-11 or h-12) for mobile accessibility.",
+    "Implement bottom tab navigation utilizing lucide-react icons, fixed at the bottom of the max-w-md container.",
+    "Implement the 'Mark as Taken' action prominently on the Home Dashboard with a satisfying visual state change.",
+    "Include 'data-testid' attributes on all interactive elements for robust testing.",
+    "Use the provided media URLs for onboarding visuals, scan graphics, empty states, and avatars.",
+    "The UI should feel tactile and soft; rely on rounded-3xl for cards and subtle shadows rather than harsh lines.",
+    "Ensure the UI elements have generous padding (p-4 or p-6) as per the 8pt grid."
+  ]
+}
