@@ -1,22 +1,27 @@
 {
   "expo": {
-    "name": "frontend",
-    "slug": "frontend",
+    "name": "MediVue",
+    "slug": "medivue",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "frontend",
-    "userInterfaceStyle": "automatic",
+    "scheme": "medivue",
+    "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Scan pills and medication bottles",
+        "NSPhotoLibraryUsageDescription": "Attach photos of your medications"
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#000"
+        "backgroundColor": "#2B5341"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES", "POST_NOTIFICATIONS"]
     },
     "web": {
       "bundler": "metro",
@@ -26,12 +31,24 @@
     "plugins": [
       "expo-router",
       [
+        "expo-camera",
+        { "cameraPermission": "Allow MediVue to scan pills with the camera." }
+      ],
+      [
+        "expo-notifications",
+        { "icon": "./assets/images/icon.png", "color": "#2B5341" }
+      ],
+      [
+        "expo-image-picker",
+        { "photosPermission": "Allow MediVue to attach pill photos." }
+      ],
+      [
         "expo-splash-screen",
         {
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#000"
+          "backgroundColor": "#F7F7F5"
         }
       ]
     ],
